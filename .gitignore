@@ -1,0 +1,24 @@
+# Python runtime and local environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Local-only original snapshot and user data
+/_original_backup_20261126/
+/chat_history.json
+
+# Unreadable files retained from the original project
+/app.py
+/chatbot.py
+/main.py
+/test_llm.py
+/my working codes.txt
+/ollama
+/Project_Setup_Guide.pdf
+/Remove-Item
